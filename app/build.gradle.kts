@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-import com.google.samples.apps.nowinandroid.NiaBuildType
+import com.example.app.template.NiaBuildType
 
 plugins {
     alias(libs.plugins.nowinandroid.android.application)
@@ -23,19 +23,22 @@ plugins {
     alias(libs.plugins.nowinandroid.android.application.firebase)
     alias(libs.plugins.nowinandroid.hilt)
     alias(libs.plugins.google.osslicenses)
-    alias(libs.plugins.baselineprofile)
-    alias(libs.plugins.roborazzi)
+    //alias(libs.plugins.baselineprofile)
+    //alias(libs.plugins.roborazzi)
     alias(libs.plugins.kotlin.serialization)
 }
 
 android {
     defaultConfig {
-        applicationId = "com.google.samples.apps.nowinandroid"
+        applicationId = "com.example.app.template"
         versionCode = 8
         versionName = "0.1.2" // X.Y.Z; X = Major, Y = minor, Z = Patch level
 
         // Custom test runner to set up Hilt dependency graph
-        testInstrumentationRunner = "com.google.samples.apps.nowinandroid.core.testing.NiaTestRunner"
+        testInstrumentationRunner = "com.example.app.template.core.testing.NiaTestRunner"
+
+        missingDimensionStrategy("contentType", "demo")
+
     }
 
     buildTypes {
@@ -54,7 +57,6 @@ android {
             // TODO: Abstract the signing configuration to a separate file to avoid hardcoding this.
             signingConfig = signingConfigs.named("debug").get()
             // Ensure Baseline Profile is fresh for release builds.
-            baselineProfile.automaticGenerationDuringBuild = true
         }
     }
 
@@ -64,7 +66,7 @@ android {
         }
     }
     testOptions.unitTests.isIncludeAndroidResources = true
-    namespace = "com.google.samples.apps.nowinandroid"
+    namespace = "com.example.app.template"
 }
 
 dependencies {
@@ -117,8 +119,8 @@ dependencies {
 
     testDemoImplementation(libs.androidx.navigation.testing)
     testDemoImplementation(libs.robolectric)
-    testDemoImplementation(libs.roborazzi)
-    testDemoImplementation(projects.core.screenshotTesting)
+    //testDemoImplementation(libs.roborazzi)
+    //testDemoImplementation(projects.core.screenshotTesting)
     testDemoImplementation(projects.core.testing)
 
     androidTestImplementation(projects.core.testing)
@@ -129,17 +131,9 @@ dependencies {
     androidTestImplementation(libs.hilt.android.testing)
     androidTestImplementation(libs.kotlin.test)
 
-    baselineProfile(projects.benchmarks)
+    //baselineProfile(projects.benchmarks)
 }
 
-baselineProfile {
-    // Don't build on every iteration of a full assemble.
-    // Instead enable generation directly for the release build variant.
-    automaticGenerationDuringBuild = false
-
-    // Make use of Dex Layout Optimizations via Startup Profiles
-    dexLayoutOptimization = true
-}
 
 dependencyGuard {
     configuration("prodReleaseRuntimeClasspath")

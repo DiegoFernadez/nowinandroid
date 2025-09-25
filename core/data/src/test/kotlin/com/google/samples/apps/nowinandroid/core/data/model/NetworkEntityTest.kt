@@ -16,11 +16,11 @@
 
 package com.google.samples.apps.nowinandroid.core.data.model
 
-import com.google.samples.apps.nowinandroid.core.model.data.NewsResource
-import com.google.samples.apps.nowinandroid.core.model.data.Topic
-import com.google.samples.apps.nowinandroid.core.network.model.NetworkNewsResource
-import com.google.samples.apps.nowinandroid.core.network.model.NetworkTopic
-import com.google.samples.apps.nowinandroid.core.network.model.asExternalModel
+import com.example.app.template.core.model.data.NewsResource
+import com.example.app.template.core.model.data.Topic
+import com.example.app.template.core.network.model.NetworkNewsResource
+import com.example.app.template.core.network.model.NetworkTopic
+import com.example.app.template.core.network.model.asExternalModel
 import kotlinx.datetime.Instant
 import org.junit.Test
 import kotlin.test.assertEquals

@@ -16,13 +16,14 @@
 
 package com.google.samples.apps.nowinandroid.core.datastore
 
+import com.example.app.template.core.datastore.IntToStringIdsMigration
 import kotlinx.coroutines.test.runTest
 import org.junit.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertTrue
 
 /**
- * Unit test for [IntToStringIdsMigration]
+ * Unit test for [com.example.app.template.core.datastore.IntToStringIdsMigration]
  */
 class IntToStringIdsMigrationTest {
 

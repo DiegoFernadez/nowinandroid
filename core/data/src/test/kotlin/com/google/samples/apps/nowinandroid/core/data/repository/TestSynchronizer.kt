@@ -17,8 +17,8 @@
 package com.google.samples.apps.nowinandroid.core.data.repository
 
 import com.google.samples.apps.nowinandroid.core.data.Synchronizer
-import com.google.samples.apps.nowinandroid.core.datastore.ChangeListVersions
-import com.google.samples.apps.nowinandroid.core.datastore.NiaPreferencesDataSource
+import com.example.app.template.core.datastore.ChangeListVersions
+import com.example.app.template.core.datastore.NiaPreferencesDataSource
 
 /**
  * Test synchronizer that delegates to [NiaPreferencesDataSource]

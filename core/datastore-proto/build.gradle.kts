@@ -20,7 +20,7 @@ plugins {
 }
 
 android {
-    namespace = "com.google.samples.apps.nowinandroid.core.datastore.proto"
+    namespace = "com.example.app.template.core.datastore.proto"
 }
 
 // Setup protobuf configuration, generating lite Java and Kotlin classes

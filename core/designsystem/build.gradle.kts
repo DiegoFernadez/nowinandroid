@@ -21,7 +21,7 @@ plugins {
 }
 
 android {
-    namespace = "com.google.samples.apps.nowinandroid.core.designsystem"
+    namespace = "com.example.app.template.core.designsystem"
     testOptions.unitTests.isIncludeAndroidResources = true
 }
 
@@ -44,5 +44,5 @@ dependencies {
     
     testImplementation(libs.hilt.android.testing)
     testImplementation(libs.robolectric)
-    testImplementation(projects.core.screenshotTesting)
+    //testImplementation(projects.core.screenshotTesting)
 }

@@ -16,12 +16,14 @@
 
 package com.google.samples.apps.nowinandroid.feature.settings
 
-import com.google.samples.apps.nowinandroid.core.model.data.DarkThemeConfig.DARK
-import com.google.samples.apps.nowinandroid.core.model.data.ThemeBrand.ANDROID
-import com.google.samples.apps.nowinandroid.core.testing.repository.TestUserDataRepository
+import com.example.app.template.core.model.data.DarkThemeConfig.DARK
+import com.example.app.template.core.model.data.ThemeBrand.ANDROID
+import com.example.app.template.core.testing.repository.TestUserDataRepository
 import com.google.samples.apps.nowinandroid.core.testing.util.MainDispatcherRule
-import com.google.samples.apps.nowinandroid.feature.settings.SettingsUiState.Loading
-import com.google.samples.apps.nowinandroid.feature.settings.SettingsUiState.Success
+import com.example.app.template.feature.settings.SettingsUiState.Loading
+import com.example.app.template.feature.settings.SettingsUiState.Success
+import com.example.app.template.feature.settings.SettingsViewModel
+import com.example.app.template.feature.settings.UserEditableSettings
 import kotlinx.coroutines.flow.collect
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.test.UnconfinedTestDispatcher

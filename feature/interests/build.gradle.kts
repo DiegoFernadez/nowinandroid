@@ -20,7 +20,7 @@ plugins {
     alias(libs.plugins.nowinandroid.android.library.jacoco)
 }
 android {
-    namespace = "com.google.samples.apps.nowinandroid.feature.interests"
+    namespace = "com.example.app.template.feature.interests"
 }
 
 dependencies {

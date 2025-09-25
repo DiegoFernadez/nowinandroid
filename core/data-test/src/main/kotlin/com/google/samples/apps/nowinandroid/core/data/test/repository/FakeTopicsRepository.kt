@@ -16,12 +16,14 @@
 
 package com.google.samples.apps.nowinandroid.core.data.test.repository
 
-import com.google.samples.apps.nowinandroid.core.data.Synchronizer
-import com.google.samples.apps.nowinandroid.core.data.repository.TopicsRepository
-import com.google.samples.apps.nowinandroid.core.model.data.Topic
-import com.google.samples.apps.nowinandroid.core.network.Dispatcher
-import com.google.samples.apps.nowinandroid.core.network.NiaDispatchers.IO
-import com.google.samples.apps.nowinandroid.core.network.demo.DemoNiaNetworkDataSource
+
+import com.example.app.template.core.data.Synchronizer
+import com.example.app.template.core.data.repository.TopicsRepository
+import com.example.app.template.core.model.data.Topic
+import com.example.app.template.core.network.di.Dispatcher
+import com.example.app.template.core.network.di.NiaDispatchers
+
+import com.example.app.template.core.network.demo.DemoNiaNetworkDataSource
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.flow
@@ -37,7 +39,7 @@ import javax.inject.Inject
  * backend.
  */
 internal class FakeTopicsRepository @Inject constructor(
-    @Dispatcher(IO) private val ioDispatcher: CoroutineDispatcher,
+    @Dispatcher(NiaDispatchers.IO) private val ioDispatcher: CoroutineDispatcher,
     private val datasource: DemoNiaNetworkDataSource,
 ) : TopicsRepository {
     override fun getTopics(): Flow<List<Topic>> = flow {
@@ -58,5 +60,5 @@ internal class FakeTopicsRepository @Inject constructor(
     override fun getTopic(id: String): Flow<Topic> = getTopics()
         .map { it.first { topic -> topic.id == id } }
 
-    override suspend fun syncWith(synchronizer: Synchronizer) = true
+    suspend fun syncWith(synchronizer: Synchronizer) = true
 }

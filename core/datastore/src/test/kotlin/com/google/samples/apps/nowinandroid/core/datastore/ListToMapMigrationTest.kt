@@ -16,6 +16,7 @@
 
 package com.google.samples.apps.nowinandroid.core.datastore
 
+import com.example.app.template.core.datastore.ListToMapMigration
 import kotlinx.coroutines.test.runTest
 import org.junit.Test
 import kotlin.test.assertEquals

@@ -16,6 +16,7 @@
 
 package com.google.samples.apps.nowinandroid.core.datastore
 
+import com.example.app.template.core.datastore.NiaPreferencesDataSource
 import com.google.samples.apps.nowinandroid.core.datastore.test.InMemoryDataStore
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.test.TestScope

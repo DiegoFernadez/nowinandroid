@@ -16,13 +16,13 @@
 
 package com.google.samples.apps.nowinandroid.core.data
 
-import com.google.samples.apps.nowinandroid.core.model.data.DarkThemeConfig.FOLLOW_SYSTEM
-import com.google.samples.apps.nowinandroid.core.model.data.FollowableTopic
-import com.google.samples.apps.nowinandroid.core.model.data.NewsResource
-import com.google.samples.apps.nowinandroid.core.model.data.ThemeBrand.DEFAULT
-import com.google.samples.apps.nowinandroid.core.model.data.Topic
-import com.google.samples.apps.nowinandroid.core.model.data.UserData
-import com.google.samples.apps.nowinandroid.core.model.data.UserNewsResource
+import com.example.app.template.core.model.data.DarkThemeConfig.FOLLOW_SYSTEM
+import com.example.app.template.core.model.data.FollowableTopic
+import com.example.app.template.core.model.data.NewsResource
+import com.example.app.template.core.model.data.ThemeBrand.DEFAULT
+import com.example.app.template.core.model.data.Topic
+import com.example.app.template.core.model.data.UserData
+import com.example.app.template.core.model.data.UserNewsResource
 import kotlinx.datetime.Clock
 import org.junit.Test
 import kotlin.test.assertEquals

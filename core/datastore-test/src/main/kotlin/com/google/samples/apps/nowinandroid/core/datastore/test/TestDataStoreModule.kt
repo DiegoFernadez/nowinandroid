@@ -18,8 +18,8 @@ package com.google.samples.apps.nowinandroid.core.datastore.test
 
 import androidx.datastore.core.DataStore
 import com.google.samples.apps.nowinandroid.core.datastore.UserPreferences
-import com.google.samples.apps.nowinandroid.core.datastore.UserPreferencesSerializer
-import com.google.samples.apps.nowinandroid.core.datastore.di.DataStoreModule
+import com.example.app.template.core.datastore.UserPreferencesSerializer
+import com.example.app.template.core.datastore.di.DataStoreModule
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.components.SingletonComponent

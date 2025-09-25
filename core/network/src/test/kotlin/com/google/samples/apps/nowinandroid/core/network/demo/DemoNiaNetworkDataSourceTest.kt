@@ -17,8 +17,9 @@
 package com.google.samples.apps.nowinandroid.core.network.demo
 
 import JvmUnitTestDemoAssetManager
-import com.google.samples.apps.nowinandroid.core.network.model.NetworkNewsResource
-import com.google.samples.apps.nowinandroid.core.network.model.NetworkTopic
+import com.example.app.template.core.network.demo.DemoNiaNetworkDataSource
+import com.example.app.template.core.network.model.NetworkNewsResource
+import com.example.app.template.core.network.model.NetworkTopic
 import kotlinx.coroutines.test.StandardTestDispatcher
 import kotlinx.coroutines.test.runTest
 import kotlinx.datetime.LocalDateTime
